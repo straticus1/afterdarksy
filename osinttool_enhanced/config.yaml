@@ -1,0 +1,58 @@
+# OSINT Tool Enhanced Configuration
+
+# Rate limiting (seconds between requests per platform)
+rate_limits:
+  instagram: 2.0
+  facebook: 2.0
+  twitter: 1.5
+  linkedin: 2.0
+  tiktok: 1.5
+  github: 1.0
+  reddit: 1.0
+  youtube: 1.5
+  default: 1.0
+
+# Feature toggles
+features:
+  username_enumeration: true
+  reverse_image_search: true
+  facial_recognition: false  # Requires explicit consent
+  breach_checking: true
+  phone_intelligence: true
+  email_intelligence: true
+  domain_intelligence: true
+  reverse_geocoding: true
+  timeline_generation: true
+  network_graph: true
+
+# API Keys (use environment variables for security)
+api_keys:
+  twitter: ${TWITTER_API_KEY}
+  hibp: ${HIBP_API_KEY}
+  google_custom_search: ${GOOGLE_CSE_KEY}
+  google_custom_search_cx: ${GOOGLE_CSE_CX}
+
+# Privacy and ethics settings
+privacy:
+  redact_by_default: true
+  require_consent_for_faces: true
+  audit_logging: true
+  data_retention_days: 30
+
+# Timeouts
+timeouts:
+  default: 15
+  image_download: 30
+  profile_fetch: 20
+
+# Output settings
+output:
+  default_format: json
+  pretty_print: true
+  include_raw_data: false
+
+# Caching
+cache:
+  enabled: true
+  directory: .osinttool-cache
+  expire_hours: 24

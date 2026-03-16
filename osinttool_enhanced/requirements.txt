@@ -1,0 +1,26 @@
+# Core dependencies
+Pillow>=10.0.0              # Image processing and EXIF
+ffmpeg-python>=0.2.0        # Video analysis
+PyYAML>=6.0                 # Configuration files
+
+# Web scraping and HTTP
+beautifulsoup4>=4.12.0      # HTML parsing
+requests>=2.31.0            # Better HTTP client (optional upgrade)
+
+# Intelligence modules
+phonenumbers>=8.13.0        # Phone number parsing and validation
+python-whois>=0.8.0         # Domain WHOIS lookups
+dnspython>=2.4.0            # DNS queries
+
+# Matching and analysis
+fuzzywuzzy>=0.18.0          # Fuzzy string matching
+python-Levenshtein>=0.21.0  # Fast string distance calculations
+face-recognition>=1.3.0     # Facial recognition (OPTIONAL - requires explicit consent)
+
+# Visualization and reporting
+networkx>=3.0               # Network graph analysis
+plotly>=5.14.0              # Interactive visualizations (optional)
+
+# Optional but recommended
+# tqdm>=4.65.0              # Progress bars for long operations
+# colorama>=0.4.6           # Colored terminal output
